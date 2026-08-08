@@ -1,0 +1,15 @@
+EJERCICIO 13 - DIAGRAMA DE CLASES: Sistema de Estudiantes
+============================================================
+
+Entidades:
+- Persona: clase base con atributos comunes (nombre, id).
+- Estudiante: hereda de Persona (herencia -> triángulo hueco apuntando a Persona).
+  Agrega atributos propios: carrera, lista de cursos inscritos.
+- Curso: clase independiente con codigo y nombreCurso.
+
+Relación Estudiante-Curso:
+- Es una ASOCIACIÓN (no herencia): un Estudiante se inscribe en 1..* Cursos,
+  y un Curso puede tener 1..* Estudiantes. Se representa con una línea simple
+  y la multiplicidad en cada extremo.
+
+Ver: Diagrama_Clases.png

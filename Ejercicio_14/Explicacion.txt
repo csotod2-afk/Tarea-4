@@ -1,0 +1,15 @@
+EJERCICIO 14 - DIAGRAMA DE SECUENCIA: Usuario consulta información de un Estudiante
+=====================================================================================
+
+Actores/objetos (lifelines):
+1. Usuario
+2. Sistema (controlador)
+3. Estudiante / Repositorio de datos
+
+Secuencia de mensajes:
+1. Usuario -> Sistema: consultarEstudiante(id)      [mensaje síncrono, línea sólida]
+2. Sistema -> Estudiante: buscarDatos(id)            [mensaje síncrono, línea sólida]
+3. Estudiante -> Sistema: retorna datos              [respuesta, línea punteada]
+4. Sistema -> Usuario: muestra información           [respuesta, línea punteada]
+
+Ver: Diagrama_Secuencia.png
